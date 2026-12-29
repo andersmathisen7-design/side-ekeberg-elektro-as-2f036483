@@ -1,0 +1,15 @@
+# Ekeberg Elektro AS
+
+- Bransje: Elektrisk installasjonsarbeid
+- Sted: Oslo
+- E-post: post@eelektro.no
+- Telefon: 480 20 444
+
+## Tjenester
+
+- Elinstallasjon og sikringsskap: Nytt elanlegg, rehabilitering av gammelt anlegg, nytt sikringsskap og feilsøking når noe ikke virker.
+- Ladeboks for elbil: Montering av ladeboks for elbil i enebolig, rekkehus og borettslag.
+
+## Om nettsiden
+
+Laget av Nettsideferdig (https://nettsideferdig.no/).
